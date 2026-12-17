@@ -1,0 +1,12 @@
+{
+  "watch_paths": [
+    "C:/Users/aynai/OneDrive/Desktop/Test FIM"
+  ],
+  "ignore_patterns": [
+    "*.log",
+    "*.tmp",
+    "__pycache__/*"
+  ],
+  "follow_symlinks": false,
+  "chunk_size": 65536
+}
