@@ -1,0 +1,1 @@
+A lightweight File Integrity Monitor built with Python and MySQL, including an interactive GUI made with Tkinter and using chunked SHA-256 hashing to detect added, modified, deleted or permission-changed files.
