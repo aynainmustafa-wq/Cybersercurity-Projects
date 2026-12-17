@@ -1,6 +1,6 @@
 {
   "watch_paths": [
-    "C:/Users/aynai/OneDrive/Desktop/Test FIM"
+    "./test_lab"
   ],
   "ignore_patterns": [
     "*.log",
