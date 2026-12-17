@@ -1,4 +1,4 @@
-# Cybersercurity-Projects
+# Cybersecurity-Projects
 A collection of cybersecurity projects, tools, and labs built in Python, Bash and C++, covering file integrity monitoring, cryptographic hashing and network security.
 
 ## Projects
