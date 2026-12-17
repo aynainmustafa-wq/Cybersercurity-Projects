@@ -8,10 +8,8 @@ All desktop GUIs follow a consistent, minimal **navy blue / pale blue / white** 
 
 ## Projects
 
-| Project | Stack | Description |
-| :--- | :--- | :--- |
-| **[File Integrity Monitor (FIM)](./FIM%20Code)** | Python, SQLite | Tracks file changes using SHA-256 baseline snapshots and flags unauthorized modifications, additions, or deletions via a desktop GUI. |
-| **[Low-Interaction Honeypot + TTP Dashboard](./Low_Interaction_Honeypot)** | Python, Bash, Tkinter | Safe localhost SSH honeypot (`127.0.0.1:2222`) that logs probes and post-login commands to JSONL, maps them to **MITRE ATT&CK TTPs**, and visualizes attacks in side-by-side Defender and Attacker GUIs. |
+* **[File Integrity Monitor (FIM)](./FIM%20Code)** *(Python, SQLite)* — Tracks file changes using SHA-256 baseline snapshots and flags unauthorized modifications, additions, or deletions via a desktop GUI.
+* **[Low-Interaction Honeypot + TTP Dashboard](./Low_Interaction_Honeypot)** *(Python, Bash, Tkinter)* — Safe localhost SSH honeypot (`127.0.0.1:2222`) that logs probes and post-login commands to JSONL, maps them to **MITRE ATT&CK TTPs**, and visualizes attacks in side-by-side Defender and Attacker GUIs.
 
 *(Update `./FIM%20Code` if your FIM folder uses a different name in the repository.)*
 
@@ -23,5 +21,6 @@ All desktop GUIs follow a consistent, minimal **navy blue / pale blue / white** 
    ```bash
    git clone [https://github.com/](https://github.com/)<your-username>/Cybersecurity-Projects.git
    cd Cybersecurity-Projects
+
 
 
