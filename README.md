@@ -12,8 +12,6 @@ All desktop GUIs follow a consistent, minimal theme and rely on standard librari
 * **[Low-Interaction Honeypot + TTP Dashboard](./Low_Interaction_Honeypot)** *(Python, Bash, Tkinter)* — Safe localhost SSH honeypot (`127.0.0.1:2222`) that logs probes and post-login commands to JSONL, maps them to **MITRE ATT&CK TTPs**, and visualizes attacks in side-by-side Defender and Attacker GUIs.
 * **[OWASP Top 10:2025 Write-Ups](./OWASP_Top_10_Writeups)** *(AppSec, SQLi, IDOR, Auth)* — Hands-on vulnerability walkthroughs, reproduction workflows and Python/SQL secure code remediation mapped to **A01**, **A05** and **A07**.
 
-*(Update any link above if a folder name in your repository differs.)*
-
 ---
 
 ## Getting Started
