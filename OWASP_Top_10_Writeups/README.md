@@ -6,7 +6,7 @@ All scenarios reference isolated, authorized training environments from **PortSw
 
 ## Progress Tracker
 
-- [x] **A01:2025** — [Broken Access Control](./A01_Broken_Access_Control/README.md) *(now includes SSRF)*
+- [x] **A01:2025** — [Broken Access Control](./A01_Broken_Access_Control/README.md) 
 - [ ] **A02:2025** — Security Misconfiguration
 - [ ] **A03:2025** — Software Supply Chain Failures
 - [ ] **A04:2025** — Cryptographic Failures
@@ -22,6 +22,6 @@ All scenarios reference isolated, authorized training environments from **PortSw
 - **`A05:2025` (Injection)** connects directly to parameterized SQLite queries used to protect baseline records in [File Integrity Monitor (FIM)](../FIM%20Code).
 - **`A07:2025` (Authentication Failures)** pairs with the credential-attack telemetry and MITRE ATT&CK classification in [Low-Interaction Honeypot + TTP Dashboard](../Low_Interaction_Honeypot).
 
-## Disclaimer
+## Disclaimer:
 
-All techniques, payloads, and code snippets in this folder are strictly for **educational purposes, secure coding practice, and authorized lab environments**.
+All techniques, payloads and code snippets in this folder are strictly for **educational purposes, secure coding practice and authorized lab environments**.
