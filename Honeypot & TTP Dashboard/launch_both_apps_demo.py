@@ -7,8 +7,8 @@ BASE_DIR = Path(__file__).resolve().parent
 
 
 def main() -> None:
-    dashboard = BASE_DIR / "dashboard.py"
-    simulator = BASE_DIR / "simulator_gui.py"
+    dashboard = BASE_DIR / "honeypot_gui.py"
+    simulator = BASE_DIR / "attacker_gui.py"
 
     print("[*] Launching Honeypot TTP Dashboard and Attack Simulator side by side...")
     p1 = subprocess.Popen([sys.executable, str(dashboard)], cwd=BASE_DIR)
